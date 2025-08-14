@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Ordem do Dia</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style3.css">
+  <link rel="icon" href="fotos/logopng.png" type="image/x-icon">
+    <link 
+        rel="stylesheet" 
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" 
+    />
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet"> 
+</head>
+<body>
+   <nav class="navbar"> 
+    <div class="logo" id="logofundo">
+        <img src="fotos/logopng.png" alt="Logo do Jogo" class="logo-imagem">
+        Ordem do Dia
+    </div>
+    <ul class="nav-links-desktop">
+        <li><a href="#Grupo">Grupo</a></li>
+        <li><a href="#Depoimento">Depoimento</a></li>
+    </ul>
+
+    <button class="cocagelada" id="cocageladaButton">
+        <i class="fas fa-bars"></i>
+    </button>
+
+    <div class="mobile-menu" id="mobileMenu">
+        <button class="close" id="closeButton">
+            <i class="fas fa-times"></i>
+        </button>
+        <ul class="nav-links-mobile">
+            <li><a href="#Grupo">Grupo</a></li>
+            <li><a href="#Depoimento">Depoimento</a></li>
+        </ul>
+    </div>
+</nav>
+    </nav>
+    <div class="container">
+    <section id="Grupo">
+        <h2>Imagem do Grupo</h2>
+        <div>
+            <button onclick="openModal()">
+                Abrir
+            </button>
+            <dialog>
+                <img src="fotos/Grupo.jpg" class="fotoss-img">
+                <button onclick="closeModal()">
+                    Fechar
+                </button>
+            </dialog>
+        </div>
+    </section>
+
+        <section id="Depoimento">
+  <h2>Depoimento dos criadores:</h2>
+  <div class="carousel-wrapper">
+    <button class="arrow left" onclick="scrollCarouselLeft()"><</button>
+    <div class="carousel" id="carousel">
+        <div class="dev-card">
+          <img src="fotos/jocoso.jpg" alt="criadr 1"class="avatar"/>
+            <h3 class="name">João Heitor</h3>
+            <p class="desc"><br>
+              Aprendi muito durante essa atividade e evoluí muito durante
+               o processo, não faria novamente.
+            </p>
+          </div>
+          <div class="dev-card">
+            <img src="fotos/rebecca.jpg" alt="Criador 2"class="avatar" />
+            <h3 class="name">Rebecca</h3>
+            <p class="desc"><br>
+              Foi muito legal participar do projeto. No começo parecia que não
+              ia dar tempo, porque estava muito bagunçado, mas conseguimos nos
+              organizar e cada um fez sua parte. No fim, ver tudo pronto e com
+              um resultado legal foi ótimo.
+              
+            </p>
+          </div>
+          <div class="dev-card">
+            <img src="fotos/diana.jpg" alt="Criador 3" class="avatar" />
+            <h3 class="name">Diana </h3>
+            <p class="desc"><br>
+              Fazer parte do projeto foi muito legal, mas também foi um pouco 
+              estressante. Foi legal  trabalhar em equipe com os meus amigos 
+              e eu gostei bastante.
+            </p>
+          </div>
+          <div class="dev-card">
+            <img src="fotos/stephany.jpg" alt="Criador 4" class="avatar" />
+            <h3 class="name">Stephany</h3>
+            <p class="desc"><br>
+              Gostei de participar, foi um projeto bem diferente, uma mistura de diversão e
+              esforço, houve muita cobrança e dificuldades, mas acho que no final foi tudo
+              necessário para que nas próximas vezes  a gente esteja mais preparada. 
+
+            </p>
+          </div>
+          <div class="dev-card">
+            <img src="fotos/sofia.jpg" alt="Criador 5" class="avatar" />
+            <h3 class="name">Sofia</h3>
+            <p class="desc"><br>
+              Achei interessante participar porque todo mundo contribuiu e aprendemos 
+              bastante juntos. Apesar de trabalhar em grupo não é fácil, deu tudo certo
+              no fim. O resultado não foi o que esperávamos mas deu pra resolver alguns
+              problemas e terminar bem.
+            </p>
+          </div>
+          <div class="dev-card">
+            <img src="fotos/MARCELI.jpg" alt="Criador 6" class="avatar" />
+            <h3 class="name">Marceli</h3>
+            <p class="desc"><br>
+              Adorei fazer trabalho com meus colegas, aprendi diversas coisas ao longo 
+              do projeto, foi engraçado, me diverti, tive meus momentos raiva por achar
+              que a arte não estava tão boa, achei que fazer um jogo seria algo absurdo,
+              mas foi maneiro.
+
+            </p>
+          </div>
+    </div>
+
+    <button class="arrow right" onclick="scrollCarouselRight()">></button>
+  </div>
+    </section>
+    <footer>
+      <div id="footer_content">
+          <div id="footer_contacts">
+              <h1>Ordem do Dia</h1>
+              <p>Nada é o que parece e nem tudo é o que você pensa.</p>
+              </div>
+          </div>
+      </div>
+      <div id="footer_copyright">
+          &#169
+          NAVE Rio - Rio de Janeiro, RJ - 2025 - Oficina Integrada 2.
+      </div>
+  </footer>
+<script src="app3.js"></script>
+</body>
+</html>

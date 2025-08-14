@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link 
+        rel="stylesheet" 
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" 
+    />
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="fotos/logopng.png" type="image/x-icon">
+    <title>Ordem do Dia</title>
+</head>
+<body>
+  <nav class="navbar"> 
+    <div class="logo" id="logofundo">
+        <img src="fotos/logopng.png" alt="Logo do Jogo" class="logo-imagem">
+        Ordem do Dia
+    </div>
+    <ul class="nav-links-desktop">
+        <li><a href="#Sobre">Sobre</a></li>
+        <li><a href="#Personagens">Personagens</a></li>
+        <li><a href="#Devs">Devs</a></li>
+        <li><a href="#Download">Download</a></li>
+    </ul>
+
+    <button class="cocagelada" id="cocageladaButton">
+        <i class="fas fa-bars"></i>
+    </button>
+
+    <div class="mobile-menu" id="mobileMenu">
+        <button class="close" id="closeButton">
+            <i class="fas fa-times"></i>
+        </button>
+        <ul class="nav-links-mobile">
+            <li><a href="#Sobre">Sobre</a></li>
+            <li><a href="#Personagens">Personagens</a></li>
+            <li><a href="#Devs">Devs</a></li>
+            <li><a href="#Download">Download</a></li>
+        </ul>
+    </div>
+</nav>
+    </nav>
+    <div class="container">
+    <section id="Sobre">
+        <h2>Sobre o Game</h2>
+        <p>Jogo desenvolvido por alunos na matéria de oficinas integradas  do colégio NAVE CEJLL.
+          Ordem do dia é um jogo para computador que utiliza de comandos simples em um formato 
+          inspirado por jogos de arcade onde você, jogador, controla o nosso prefeito do rio de
+           janeiro chamado  Jair Inácio Rousseff Neves Goulart Café Vargas, onde como presidente 
+           do brasil você precisa distribuir o dinheiro público entre 3 classes sociais, Burgueses,
+            Proletários e POBRES
+    </p>
+    <div id="imogem">
+    <img src="fotos/imagemfundo.png" class="fotoss-img">
+    </div>
+    </section>
+
+    <section id="Personagens">
+        <h2>Personagens</h2>
+        <p>Em Ordem do dia possuímos 4 personagens principais que são eles;
+          Presidente (jogador): personagem com roupa social que durante o jogo se encontra na barra inferior da tela.
+          Virgínia Fonema; uma mulher muito rica, loira, influenciadora decidida, e que irá neste jogo representar os burgueses, recebendo as cartas amarelas.
+          Tonho Pereira Silva;Homem em situação de rua, ex programador de java, do qual neste jogo representa os POBRES,  recebendo as cartas roxas.
+          “Joca”João Carlos Peres Neri; trabalhador focado, cheio de dívidas e impostos pra pagar de sua lojinha, mas se recusa a fechar 
+          as portas, neste jogo ele representa os Proletários, recebendo as cartas verdes. 
+    </p>
+    <div id="imogem">
+    <img src="fotos/personagens.jpg" class="fotoss-img" alt="Imagem dos personagens do jogo Ordem do Dia">
+    </div>
+    </section>
+    <section id="chosen-theme" class="chosen-theme">
+      <img src="fotos/ODS_16.jpg" alt="Imagem sobre o tema escolhido" id="fotocard">
+      <div>
+        <h2>Tema Escolhido</h2>
+        <p>
+          Nosso jogo aborda o <strong>ODS 16 – Paz, Justiça e Instituições Eficazes</strong>, que trata da promoção de sociedades justas e inclusivas.
+        </p>
+        <p>
+          Através de <strong>Dinheiro não cai do céu</strong>, mostramos como a corrupção e a desigualdade afetam o acesso à justiça e à cidadania.
+        </p>
+      </div>
+    </section>
+        <section id="Devs">
+  <h2>Conheça os Criadores</h2>
+  <div class="carousel-wrapper">
+    <button class="arrow left" onclick="scrollCarouselLeft()"><</button>
+    <div class="carousel" id="carousel">
+        <div class="dev-card">
+          <img src="fotos/jocoso.jpg" alt="criadr 1"class="avatar"/>
+            <h3 class="name">João Heitor</h3>
+            <p class="role">Joca</p>
+            <p class="desc">
+              Desenvolvedor do jogo<br>
+              Game Designer<br>
+              Valorant e Miu<br>
+              Programador <br>
+              Adora smite.
+            </p>
+          </div>
+          <div class="dev-card">
+            <img src="fotos/rebecca.jpg" alt="Criador 2"class="avatar" />
+            <h3 class="name">Rebecca</h3>
+            <p class="role">Receba</p>
+            <p class="desc"><br>
+              Desenvolvedora Web,<br>
+              Depressiva,<br>
+              Gosta de guaravita e <br>
+              Ama comer banana.
+            </p>
+          </div>
+          <div class="dev-card">
+            <img src="fotos/diana.jpg" alt="Criador 3" class="avatar" />
+            <h3 class="name">Diana </h3>
+            <p class="role">Diaba</p>
+            <p class="desc">
+              Desenvolvedora Web,<br>
+              Musica e Efeitos Sonoros<br>
+              Come uva verde <br>
+              Guitarra.
+            </p>
+          </div>
+          <div class="dev-card">
+            <img src="fotos/stephany.jpg" alt="Criador 4" class="avatar" />
+            <h3 class="name">Stephany</h3>
+            <p class="role">Stephany</p>
+            <p class="desc">
+              Designer de personagens<br>
+              Vive em cativeiro<br>
+              É casada com Castiel<br>
+              Ama açaí.
+            </p>
+          </div>
+          <div class="dev-card">
+            <img src="fotos/sofia.jpg" alt="Criador 5" class="avatar" />
+            <h3 class="name">Sofia</h3>
+            <p class="role">Sofia</p>
+            <p class="desc">
+              Designer<br>
+              Egraçada, maluca<br>
+              Come e dorme<br>
+              Ama menó Toddy.
+            </p>
+          </div>
+          <div class="dev-card">
+            <img src="fotos/MARCELI.jpg" alt="Criador 6" class="avatar" />
+            <h3 class="name">Marceli</h3>
+            <p class="role">Marceli</p>
+            <p class="desc">
+              Designer<br>
+              Legal<br>
+              Adora peturbar<br>
+              Alegre e timida de vez em quando.
+            </p>
+          </div>
+    </div>
+
+    <button class="arrow right" onclick="scrollCarouselRight()">></button>
+  </div>
+  <a href='pagina3.html'><button>Clique Aqui!</button></a>
+    </section>
+
+    <section id="Download">
+        <h2> Disponivel aqui</h2>
+        <p>Em breve!
+          <br>
+          Estamos nos preparando para o lançamento oficial do nosso jogo aqui no site. Em breve, 
+          você poderá mergulhar nessa nova experiência diretamente por esta plataforma. Fique atento 
+          às atualizações e não perca nenhuma novidade!</p>
+    </section>
+    </div>
+    <footer>
+      <div id="footer_content">
+          <div id="footer_contacts">
+              <h1>Ordem do Dia</h1>
+              <p>Nada é o que parece e nem tudo é o que você pensa.</p>
+              </div>
+          </div>
+      </div>
+      <div id="footer_copyright">
+          &#169
+          NAVE Rio - Rio de Janeiro, RJ - 2025 - Oficina Integrada 2.
+      </div>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>
